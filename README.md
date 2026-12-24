@@ -93,9 +93,7 @@ I enjoy collaborating with developers and contributing improvements to real-worl
 
 ## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TusharNegi6986&theme=tokyo-night&hide_border=true&bg_color=0D1117)
-
----
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TusharNegi6986&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&custom_title=Tushar's%20GitHub%20Activity)
 
 ## 🤝 Connect With Me
 
